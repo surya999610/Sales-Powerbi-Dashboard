@@ -99,8 +99,3 @@ Sales-Powerbi-Dashboard/
 ## 👤 Author
 
 Surya Gautam
-
-## 📬 Contact
-- GitHub: https://github.com/surya999610
-- Email: suryagautam999@gmail.com
-- LinkedIn: https://www.linkedin.com/in/surya-gautam-03bba6286/
